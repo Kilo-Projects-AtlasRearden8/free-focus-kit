@@ -1,0 +1,6 @@
+Problem: Low-energy and ADHD adults lose tasks to overwhelm every day. One realistic example: Maya, a registered nurse working rotating night shifts, opens her to-do app at 7:00 AM after a shift and stares at 43 items for nearly an hour because nothing tells her which single thing to do first, so she does nothing and the list keeps growing.
+Who: Low-energy and ADHD adults, especially healthcare workers and shift workers with irregular schedules who have limited executive function at the start and end of the day.
+Today: They cope with heavy productivity apps like Notion or Todoist that require setup energy they don't have, or with scattered paper scraps that get lost — both hurt because tasks fall through the cracks and shame spirals begin.
+Alternatives: Goblin.tools (Magic ToDo) slices tasks well but is web-only, pushes account creation, and offers no printable worksheets; Etsy ADHD printables are printable but not fillable digitally, cost money, and don't include a body-doubling checklist or shutdown routine.
+Why this wins: One free kit of fillable Markdown + printable HTML worksheets that works offline, needs no account, and combines brain-dump, task slicer, body-doubling checklist, and shutdown routine — built for low energy, not high-performance optimization.
+VERDICT: BUILD

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brain-Dump Sheet — Free Focus Kit</title>
+<style>
+  :root { --ink: #1f2937; --muted: #6b7280; --line: #e5e7eb; --accent: #4f46e5; }
+  * { box-sizing: border-box; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--ink); line-height: 1.5; margin: 0; padding: 0; font-size: 11pt; }
+  .page { width: 210mm; min-height: 297mm; margin: 0 auto; padding: 18mm 16mm 14mm; background: #fff; }
+  .print-only { display: none; }
+  @media print {
+    body { background: #fff; }
+    .page { width: 100%; min-height: auto; margin: 0; padding: 14mm 12mm 12mm; }
+    .print-only { display: block; text-align: center; color: var(--muted); font-size: 8pt; margin-top: 8mm; }
+    .screen-only { display: none; }
+    @page { size: A4; margin: 0; }
+    button.no-print { display: none !important; }
+    .no-print { display: none !important; }
+  }
+  h1 { font-size: 18pt; margin: 0 0 2mm 0; color: var(--ink); }
+  h2 { font-size: 12.5pt; margin: 8mm 0 2mm 0; color: var(--ink); border-bottom: 1.5px solid var(--line); padding-bottom: 1mm; }
+  h3 { font-size: 10.5pt; margin: 5mm 0 1.5mm 0; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  p { margin: 0 0 3mm 0; }
+  ul { margin: 0 0 4mm 0; padding-left: 6mm; }
+  li { margin-bottom: 1.5mm; }
+  .meta { display: flex; gap: 8mm; margin-bottom: 6mm; font-size: 10pt; color: var(--muted); }
+  .meta span { font-size: 9pt; }
+  .fill-line { border-bottom: 1px solid var(--ink); display: inline-block; min-width: 120px; padding-bottom: 1mm; }
+  .fill-block { border: 1px solid var(--line); border-radius: 4px; padding: 3mm 4mm; margin-bottom: 3mm; min-height: 10mm; }
+  .fill-block p { margin: 0 0 1.5mm 0; }
+  .fill-block p:last-child { margin-bottom: 0; }
+  .checkbox-line { display: flex; align-items: flex-start; gap: 4mm; margin-bottom: 2.5mm; }
+  .checkbox-line input[type="checkbox"] { margin-top: 1mm; width: 10pt; height: 10pt; flex-shrink: 0; accent-color: var(--accent); }
+  .checkbox-line label { margin: 0; font-size: 10pt; }
+  .checkbox-line .fill-line { min-width: 140px; }
+  .rule { margin: 6mm 0 4mm 0; padding-top: 3mm; border-top: 1px solid var(--line); font-size: 9pt; color: var(--muted); }
+  .box { border: 1px solid var(--line); border-radius: 6px; padding: 4mm 5mm; margin-bottom: 5mm; background: #fafafa; }
+  .box h3 { margin-top: 0; border: none; text-transform: none; letter-spacing: normal; color: var(--ink); font-size: 10pt; margin-bottom: 2mm; }
+  .box ul { margin-bottom: 0; }
+  footer { margin-top: 8mm; font-size: 8pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 2mm; }
+  .brand { font-weight: 600; color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Brain-Dump Sheet</h1>
+  <p style="margin-bottom: 5mm;">Get everything out of your head and onto paper. No order, no judgment, no deadlines. Just dump it all out so your brain can stop holding onto it.</p>
+
+  <div class="meta">
+    <span><strong>Today:</strong> <span class="fill-line"></span></span>
+    <span><strong>Time I have:</strong> <span class="fill-line" style="min-width:60px;"></span> minutes</span>
+  </div>
+
+  <h2>1. What&rsquo;s on my mind right now?</h2>
+  <p style="font-size:9.5pt; color:var(--muted); margin-bottom:3mm;">Write down anything swimming around in your head — tasks, worries, ideas, random things you don&rsquo;t want to forget. One thing per line. Don&rsquo;t sort it. Don&rsquo;t fix it. Just get it out.</p>
+  <div class="checkbox-line"><input type="checkbox" id="b1"><label for="b1"></label><span class="fill-line"></span></div>
+  <div class="checkbox-line"><input type="checkbox" id="b2"><label for="b2"></label><span class="fill-line"></span></div>
+  <div class="checkbox-line"><input type="checkbox" id="b3"><label for="b3"></label><span class="fill-line"></span></div>
+  <div class="checkbox-line"><input type="checkbox" id="b4"><label for="b4"></label><span class="fill-line"></span></div>
+  <div class="checkbox-line"><input type="checkbox" id="b5"><label for="b5"></label><span class="fill-line"></span></div>
+  <div class="checkbox-line"><input type="checkbox" id="b6"><label for="b6"></label><span class="fill-line"></span></div>
+  <div class="checkbox-line"><input type="checkbox" id="b7"><label for="b7"></label><span class="fill-line"></span></div>
+  <div class="checkbox-line"><input type="checkbox" id="b8"><label for="b8"></label><span class="fill-line"></span></div>
+
+  <h2>2. What&rsquo;s worrying me?</h2>
+  <p style="font-size:9.5pt; color:var(--muted); margin-bottom:3mm;">Name the specific worries so they stop looping in the background.</p>
+  <div class="fill-block"><p><span class="fill-line" style="min-width:100%;"></span></p></div>
+  <div class="fill-block"><p><span class="fill-line" style="min-width:100%;"></span></p></div>
+  <div class="fill-block"><p><span class="fill-line" style="min-width:100%;"></span></p></div>
+
+  <h2>3. What needs to happen today?</h2>
+  <p style="font-size:9.5pt; color:var(--muted); margin-bottom:3mm;">From the list above, circle the things that actually need attention today. Everything else can wait.</p>
+  <div class="checkbox-line"><input type="checkbox" id="t1"><label for="t1"></label><span class="fill-line"></span> <span style="font-size:8pt;color:var(--muted);">(today)</span></div>
+  <div class="checkbox-line"><input type="checkbox" id="t2"><label for="t2"></label><span class="fill-line"></span> <span style="font-size:8pt;color:var(--muted);">(today)</span></div>
+  <div class="checkbox-line"><input type="checkbox" id="t3"><label for="t3"></label><span class="fill-line"></span> <span style="font-size:8pt;color:var(--muted);">(today)</span></div>
+  <p style="font-size:10pt; margin-top:3mm;"><strong>If today feels like too much, pick ONE thing. Just one.</strong></p>
+
+  <h2>4. One tiny next step</h2>
+  <p style="font-size:9.5pt; color:var(--muted); margin-bottom:3mm;">The smallest possible move I can make in the next 10 minutes:</p>
+  <div class="fill-block"><p><span class="fill-line" style="min-width:100%;"></span></p></div>
+
+  <div class="box">
+    <h3>If you get stuck</h3>
+    <ul>
+      <li>Start with anything small. A glass of water counts.</li>
+      <li>Opening the app counts.</li>
+      <li>Writing one line counts.</li>
+      <li>Momentum beats motivation.</li>
+    </ul>
+  </div>
+
+  <footer class="print-only">Created by Asdale Dynamics, LLC — free fillable worksheet, no account needed.</footer>
+</div>
+<button class="screen-only no-print" onclick="window.print()">Print this sheet</button>
+</body>
+</html>

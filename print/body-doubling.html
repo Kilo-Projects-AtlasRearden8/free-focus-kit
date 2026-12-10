@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Body-Doubling Checklist — Free Focus Kit</title>
+<style>
+  :root { --ink: #1f2937; --muted: #6b7280; --line: #e5e7eb; --accent: #4f46e5; }
+  * { box-sizing: border-box; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--ink); line-height: 1.5; margin: 0; padding: 0; font-size: 11pt; }
+  .page { width: 210mm; min-height: 297mm; margin: 0 auto; padding: 18mm 16mm 14mm; background: #fff; }
+  .print-only { display: none; }
+  @media print {
+    body { background: #fff; }
+    .page { width: 100%; min-height: auto; margin: 0; padding: 14mm 12mm 12mm; }
+    .print-only { display: block; text-align: center; color: var(--muted); font-size: 8pt; margin-top: 8mm; }
+    .screen-only { display: none; }
+    @page { size: A4; margin: 0; }
+    button.no-print, .no-print { display: none !important; }
+  }
+  h1 { font-size: 18pt; margin: 0 0 2mm 0; color: var(--ink); }
+  h2 { font-size: 12.5pt; margin: 8mm 0 2mm 0; color: var(--ink); border-bottom: 1.5px solid var(--line); padding-bottom: 1mm; }
+  h3 { font-size: 10.5pt; margin: 5mm 0 1.5mm 0; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  p { margin: 0 0 3mm 0; }
+  .meta { display: flex; gap: 8mm; margin-bottom: 6mm; font-size: 10pt; color: var(--muted); flex-wrap: wrap; }
+  .meta span { font-size: 9pt; }
+  .fill-line { border-bottom: 1px solid var(--ink); display: inline-block; min-width: 120px; padding-bottom: 1mm; }
+  .fill-block { border: 1px solid var(--line); border-radius: 4px; padding: 3mm 4mm; margin-bottom: 3mm; min-height: 10mm; }
+  .fill-block p { margin: 0; }
+  .checkbox-line { display: flex; align-items: flex-start; gap: 4mm; margin-bottom: 2.5mm; }
+  .checkbox-line input[type="checkbox"] { margin-top: 1mm; width: 10pt; height: 10pt; flex-shrink: 0; accent-color: var(--accent); }
+  .checkbox-line label { margin: 0; font-size: 10pt; }
+  .checkbox-line .fill-line { min-width: 140px; }
+  .box { border: 1px solid var(--line); border-radius: 6px; padding: 4mm 5mm; margin-bottom: 5mm; background: #fafafa; }
+  .box h3 { margin-top: 0; border: none; text-transform: none; letter-spacing: normal; color: var(--ink); font-size: 10pt; margin-bottom: 2mm; }
+  .box ul { margin-bottom: 0; padding-left: 6mm; }
+  .box ul li { margin-bottom: 1.5mm; }
+  footer { margin-top: 8mm; font-size: 8pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 2mm; }
+  .brand { font-weight: 600; color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Body-Doubling Checklist</h1>
+  <p style="margin-bottom: 5mm;">Body doubling means working alongside someone else (in person or on a video call) while each of you does your own thing. Their presence helps you stay on track. Use this checklist before, during, and after a body-doubling session.</p>
+
+  <div class="meta">
+    <span><strong>Date:</strong> <span class="fill-line"></span></span>
+    <span><strong>Session length:</strong> <span class="fill-line" style="min-width:50px;"></span> minutes</span>
+    <span><strong>Partner:</strong> <span class="fill-line"></span></span>
+  </div>
+
+  <h2>Before we start</h2>
+  <div class="checkbox-line"><input type="checkbox" id="pre1"><label for="pre1">I picked ONE task to work on:</label> <span class="fill-line"></span></div>
+  <div class="checkbox-line"><input type="checkbox" id="pre2"><label for="pre2">I told my partner what my task is (even if they&rsquo;re doing something else)</label></div>
+  <div class="checkbox-line"><input type="checkbox" id="pre3"><label for="pre3">I set a timer (try 25 minutes to start)</label></div>
+  <div class="checkbox-line"><input type="checkbox" id="pre4"><label for="pre4">I cleared distractions (phone away, notifications off, one tab open)</label></div>
+  <div class="checkbox-line"><input type="checkbox" id="pre5"><label for="pre5">I have water and anything else I need within reach</label></div>
+
+  <h2>During the session</h2>
+  <div class="checkbox-line"><input type="checkbox" id="dur1"><label for="dur1">I started with the tiniest possible version of the task</label></div>
+  <div class="checkbox-line"><input type="checkbox" id="dur2"><label for="dur2">I checked in with my partner when the timer went off</label></div>
+  <div class="checkbox-line"><input type="checkbox" id="dur3"><label for="dur3">If I got stuck, I named the block out loud:</label> <span class="fill-line">"I&rsquo;m stuck on ______"</span></div>
+  <div class="checkbox-line"><input type="checkbox" id="dur4"><label for="dur4">I took a short break if my energy dropped</label></div>
+  <div class="checkbox-line"><input type="checkbox" id="dur5"><label for="dur5">I noted what I finished:</label> <span class="fill-line"></span></div>
+
+  <h2>After we finish</h2>
+  <div class="checkbox-line"><input type="checkbox" id="post1"><label for="post1">I wrote down what got done</label></div>
+  <div class="checkbox-line"><input type="checkbox" id="post2"><label for="post2">I noted what still needs doing:</label> <span class="fill-line"></span></div>
+  <div class="checkbox-line"><input type="checkbox" id="post3"><label for="post3">I closed my workspace / put my materials away</label></div>
+  <div class="checkbox-line"><input type="checkbox" id="post4"><label for="post4">I thanked my partner (even over text)</label></div>
+
+  <div class="box">
+    <h3>If I&rsquo;m flying solo</h3>
+    <p style="font-size:9.5pt; color:var(--muted); margin-bottom:2mm;">Use a body-doubling alternative:</p>
+    <ul>
+      <li>Focusmate or another virtual co-working session</li>
+      <li>A YouTube "study with me" video</li>
+      <li>A phone call with a friend while you both work quietly</li>
+      <li>Sit in a library or coffee shop near other people working</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h3>Tip</h3>
+    <p style="font-size:9.5pt; color:var(--muted); margin-bottom:0;">The goal isn&rsquo;t perfection. The goal is showing up and doing one small thing next to another human. That&rsquo;s enough.</p>
+  </div>
+
+  <footer class="print-only">Created by Asdale Dynamics, LLC — free fillable worksheet, no account needed.</footer>
+</div>
+<button class="screen-only no-print" onclick="window.print()">Print this sheet</button>
+</body>
+</html>
