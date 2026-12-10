@@ -10,42 +10,68 @@ and practical tools. Asdale Dynamics is the LLC of Dylan Asdale, registered
 nurse turned AI author and founder (Indiana, formed October 2026), author of
 _The Massive AI Manual_ and hub site dylanasdale.github.io.
 
-## What&rsquo;s inside
+## What's inside
 
-| Worksheet | What it does |
-|---|---|
-| `worksheets/brain-dump.md` / `print/brain-dump.html` | Get everything out of your head onto paper, no order, no judgment |
-| `worksheets/task-slicer.md` / `print/task-slicer.html` | Slice one overwhelming task into tiny 2–10 minute steps |
-| `worksheets/body-doubling.md` / `print/body-doubling.html` | Before/during/after checklist for working alongside another human |
-| `worksheets/shutdown-routine.md` / `print/shutdown-routine.html` | End-of-day routine to close open loops and stop work following you home |
+| Worksheet | Printable sheet | What it does |
+|---|---|---|
+| `worksheets/brain-dump.md` | `print/brain-dump.html` | Get everything out of your head onto paper, no order, no judgment |
+| `worksheets/task-slicer.md` | `print/task-slicer.html` | Slice one overwhelming task into tiny 2–10 minute steps |
+| `worksheets/body-doubling.md` | `print/body-doubling.html` | Before/during/after checklist for working alongside another human |
+| `worksheets/shutdown-routine.md` | `print/shutdown-routine.html` | End-of-day routine to close open loops and stop work following you home |
 
 ## Usage
 
-Open a worksheet in your text editor and fill it in, or print the HTML sheet
-and write on it:
+You don't need an account, an app, or an internet connection. Pick the format
+that matches your energy level today.
+
+### Fill it in digitally
+
+Open any Markdown worksheet in your text editor and type right into the blank
+lines:
 
 ```bash
-# 1. Get the kit
 cd /path/to/free-focus-kit
-
-# 2. Open a worksheet in your editor (fill it in digitally)
 code worksheets/brain-dump.md
 # or
 nano worksheets/task-slicer.md
+```
 
-# 3. Print a sheet to write on by hand
-# Open any HTML file in your browser and press Ctrl+P (or Cmd+P on Mac)
-google-chrome print/brain-dump.html   # Linux
-open print/task-slicer.html           # macOS
-start print/body-doubling.html        # Windows
+### Print and write on paper
 
-# 4. Run the offline test suite
+Open any HTML sheet in your web browser, then press Ctrl+P (or Cmd+P on Mac)
+to print. Each sheet is one A4 page with clean print-only styles.
+
+```bash
+# Linux
+google-chrome print/brain-dump.html
+
+# macOS
+open print/task-slicer.html
+
+# Windows
+start print/body-doubling.html
+```
+
+Each HTML sheet also has a "Print this sheet" button on screen.
+
+### Run the tests
+
+The kit includes an offline test suite that verifies all files are present,
+well-formed, and credited to Asdale Dynamics, LLC:
+
+```bash
 npm test
 ```
 
-Each worksheet is a single A4 page. The HTML versions include a "Print this
-sheet" button on screen and clean, print-only styles when you send them to a
-printer.
+### Which worksheet to start with
+
+- **Can't think straight?** Start with the brain-dump. Get it all out, no
+  order, no judgment.
+- **One big task feels impossible?** Use the task-slicer to break it into
+  2–10 minute steps.
+- **Need company to focus?** Use the body-doubling checklist, even if you're
+  flying solo.
+- **Work follows you home?** Use the shutdown routine to close the day.
 
 ## Who this is for
 

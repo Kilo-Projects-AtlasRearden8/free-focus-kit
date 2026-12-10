@@ -29,20 +29,25 @@ cd /path/to/free-focus-kit
 
 # Fill in a worksheet digitally
 code worksheets/brain-dump.md
+# or
+nano worksheets/task-slicer.md
 
 # Print a sheet to write on by hand (open in browser, Ctrl+P / Cmd+P)
 google-chrome print/brain-dump.html
+open print/task-slicer.html
+start print/body-doubling.html
 
 # Run the offline test suite
 npm test
 ```
 
-Each HTML sheet has a "Print this sheet" button and print-only CSS for clean A4 output.
+Each HTML sheet also has a "Print this sheet" button on screen and clean
+print-only CSS for A4 output.
 
 ## Verification results
 
 - `npm test` (Node.js v20.19.2 built-in `node --test`, fully offline, no dependencies): 8 tests, 8 pass, 0 fail
-  - All required files exist
+  - All 14 required files exist
   - LICENSE contains exact line `Copyright (c) 2026 Asdale Dynamics, LLC`
   - README credits Asdale Dynamics, LLC and has a Usage section with copy-paste commands
   - All 4 HTML files have doctype, html tags, `@media print` styles, and `window.print()`
